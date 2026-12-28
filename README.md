@@ -2,23 +2,6 @@
 
 A modular **Python 3.11+** computer-vision and AI suite that bundles gesture-controlled tracking modes with an interactive **Stark HUD Dock**, an authentic **Iron Man Boot Sequence**, full **Mouse & Touch Click Controls**, an acoustic-grade **Cinema Sound Synthesizer**, and an integrated **J.A.R.V.I.S. AI Voice & Multimodal Vision Assistant** powered by the **Google Gemini API ("yourself api")**, synthesized Iron Man audio physics, and real-time holographic HUD interfaces.
 
----
-
-## What's New in Version 3.0
-
-- 🎶 **Acoustic-Grade Cinema Sound Synthesizer**: Completely eliminated all irritating screeching / piercing sounds. Replaced with warm, velvety, cinema-quality sounds:
-  - **Mode Switching Whoosh**: Silky 440→220 Hz downward glide with soft hanning envelope, filtered warm air wash, and 329 Hz E4 bell overtone.
-  - **UI Tap**: Warm 587 Hz D5 acoustic marimba glass tap with soft envelope, replacing harsh beeps.
-  - **J.A.R.V.I.S. Chime**: Majestic C-Major 9th chord (C5, E5, G5, B5, D6) with warm chorus.
-  - **Repulsor Turbine Surge & Blast**: Deep 65–280 Hz turbine engine surge and 45 Hz sub-bass punch with low-pass air displacement shockwave.
-  - **Master Volume & Mute**: Global volume control (`+/-` keys, `M` mute key, clickable `[ 🔊 / 🔇 ]` dock button, voice commands).
-- 🦾 **Mark LXXXV Nanotech Cybernetic Hand Tracking**: High-tech dual-layer glowing plasma conduits, micro-bearing knuckle nodes with holographic targeting brackets, and an interactive glowing palm Arc Repulsor core.
-- ⚡ **Unibeam Weapon Discharge**: High-energy Arc Reactor beam discharge with particle shockwaves. Activated via palms together gesture, voice command (*"J.A.R.V.I.S., fire unibeam"*), or the `U` key.
-- 🛡️ **Nanotech Energy Shield**: Shimmering hexagonal forcefield barrier. Activated via crossed wrists gesture, voice command (*"Deploy shield"*), or the `D` key.
-- 💓 **Live Biometric ECG Telemetry**: Real-time dynamic P-Q-R-S-T cardiac waveform monitor integrated directly into the Mark LXXXV HUD telemetry dock.
-- 🎙️ **Real-Time Voice Recognition ("Ear")**: Continuous microphone hearing with offline natural-language parser + Gemini fallback. Obeying all pilot commands hands-free!
-
----
 
 ## Highlights
 
@@ -194,52 +177,4 @@ You can control everything directly with your **mouse** without memorizing short
   - `Q` or `Esc`: Quit application
 
 ---
-
-## J.A.R.V.I.S. AI Configuration
-
-Your `.env` file can be configured from `.env.example`:
-```env
-GEMINI_API_KEY=your_key_here
-JARVIS_MODEL=gemini-3.8-flash
-JARVIS_VOICE=true
-```
-
-J.A.R.V.I.S. automatically connects to **Gemini 3.8 Flash** with automatic fallback to local Stark tactical rules whenever offline!
-
----
-
-## Run
-
-```powershell
-.venv\Scripts\python -m gesture_vision.main
-```
-
-Optional CLI flags:
-```powershell
-.venv\Scripts\python -m gesture_vision.main --camera 0 --fps 30 --sidebar
-```
-
----
-
-## Operational Notes
-- `pycaw` volume control is Windows-only and fails safely on unsupported systems.
-- Missing optional dependencies are handled gracefully to keep the app running.
-- Target FPS can be tuned in `gesture_vision/config/default_config.json`.
-- Voice commands and wake-word listening use `SpeechRecognition` with microphone support.
-
----
-
-## Test Suite
-
-Run unit and integration tests:
-
-```powershell
-.venv\Scripts\python -m unittest discover -s tests -v
-```
-
-- [`tests/test_core.py`](file:///c:/Users/LENOVO/ironman/tests/test_core.py)
-- [`tests/test_feature_modes.py`](file:///c:/Users/LENOVO/ironman/tests/test_feature_modes.py)
-- [`tests/test_new_modes.py`](file:///c:/Users/LENOVO/ironman/tests/test_new_modes.py)
-- [`tests/test_jarvis.py`](file:///c:/Users/LENOVO/ironman/tests/test_jarvis.py)
-- [`tests/test_ironman_mode.py`](file:///c:/Users/LENOVO/ironman/tests/test_ironman_mode.py)
 
